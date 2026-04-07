@@ -1,0 +1,8 @@
+Clipboard desktop app em Python com:
+- interface em CustomTkinter
+- entrada de ate 12 linhas
+- preview F1-F12 em tempo real
+- hotkeys globais com keyboard
+- copia para clipboard com pyperclip
+- colagem rapida com ESC
+- toggle global via ALT+Q
